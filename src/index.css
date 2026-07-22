@@ -1,0 +1,41 @@
+:root {
+  --pink-light: #fff0f6;
+  --pink: #ffd6e8;
+  --purple: #a855f7;
+  --purple-light: #f3e8ff;
+  --yellow: #facc15;
+  --green: #22c55e;
+  --text-dark: #4a3b52;
+  --text-light: #8b7d94;
+  --card-bg: #ffffff;
+  --shadow-soft: 0 4px 16px rgba(168, 85, 247, 0.12);
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(180deg, var(--pink-light), #fff);
+  color: var(--text-dark);
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  max-width: 480px;   /* mobile-first, feels app-like even on desktop */
+  margin: 0 auto;
+  min-height: 100svh;
+  padding-bottom: 80px; /* room for bottom nav */
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}

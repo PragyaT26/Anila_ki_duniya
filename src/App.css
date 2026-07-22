@@ -1,0 +1,629 @@
+.app {
+  position: relative;
+  min-height: 100svh;
+}
+
+/* ===== Bottom Nav ===== */
+.app nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+  padding: 10px 0;
+  z-index: 100;
+}
+
+.app nav button {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: var(--text-light);
+  padding: 8px 16px;
+  border-radius: 12px;
+}
+
+/* ===== Home Page ===== */
+.home-page {
+  padding: 20px 16px 30px;
+}
+
+.home-hero-content {
+  text-align: center;
+}
+
+.home-title {
+  font-size: 26px;
+  color: var(--purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.home-stat-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 10px 4px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.home-stat-value {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--purple);
+}
+
+.home-stat-label {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+.home-agent {
+  margin: 20px 0;
+}
+
+.home-section-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* ===== Progress Page ===== */
+.progress-page {
+  padding: 20px 16px 30px;
+}
+
+.progress-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--purple);
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.progress-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.progress-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 16px 8px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.progress-card-value {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.progress-card-label {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+.progress-subtitle {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.progress-game-item {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-soft);
+}
+
+.progress-game-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.progress-game-name {
+  flex: 1;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.progress-game-count {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.progress-bar-container {
+  height: 8px;
+  background: var(--purple-light);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--purple), #ec4899);
+  border-radius: 8px;
+}
+
+.progress-game-best {
+  font-size: 12px;
+  color: var(--text-light);
+  display: block;
+  margin-top: 6px;
+}
+
+/* ===== Game Screen ===== */
+.game-screen {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-play-area {
+  flex: 1;
+  padding: 20px 16px;
+}
+
+.game-summary {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.summary-card {
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  width: 100%;
+}
+
+.summary-emoji {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.summary-title {
+  font-size: 20px;
+  color: var(--purple);
+  margin-bottom: 16px;
+}
+
+.summary-score {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.summary-separator {
+  color: var(--text-light);
+  margin: 0 4px;
+}
+
+.summary-stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.summary-achievements {
+  background: var(--purple-light);
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.summary-achievement-badge {
+  display: inline-block;
+  background: var(--yellow);
+  border-radius: 12px;
+  padding: 4px 10px;
+  font-size: 12px;
+  margin: 4px;
+}
+
+.summary-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.summary-btn {
+  flex: 1;
+  border: none;
+  border-radius: 16px;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.summary-btn-play {
+  background: var(--purple);
+  color: white;
+}
+
+.summary-btn-home {
+  background: var(--purple-light);
+  color: var(--purple);
+}
+
+/* ===== Achievements Page ===== */
+.achievements-page {
+  padding: 20px 16px 30px;
+}
+
+.achievements-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.achievements-icon {
+  color: var(--yellow);
+}
+
+.achievements-title {
+  font-size: 22px;
+  margin: 8px 0 4px;
+}
+
+.achievements-count {
+  color: var(--text-light);
+  font-size: 13px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.achievement-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 16px 10px;
+  text-align: center;
+  position: relative;
+  box-shadow: var(--shadow-soft);
+}
+
+.achievement-locked {
+  opacity: 0.5;
+}
+
+.achievement-emoji {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.achievement-name {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.achievement-desc {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+.achievement-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 14px;
+}
+
+/* ===== Agent ===== */
+.agent-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.agent-avatar-container {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.agent-avatar {
+  font-size: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.agent-glow {
+  position: absolute;
+  inset: -8px;
+  background: radial-gradient(circle, var(--pink) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.agent-info {
+  display: none; /* name/badge shown compactly; toggle to flex if you want them visible inline */
+}
+
+.agent-name {
+  font-size: 14px;
+  color: var(--purple);
+}
+
+.agent-badge {
+  font-size: 10px;
+  color: var(--text-light);
+}
+
+.agent-bubble {
+  flex: 1;
+  background: var(--purple-light);
+  border-radius: 16px;
+  padding: 12px 14px;
+  min-height: 20px;
+}
+
+.agent-message {
+  font-size: 14px;
+  color: var(--text-dark);
+  line-height: 1.4;
+}
+
+.typing-cursor {
+  font-weight: 700;
+  color: var(--purple);
+}
+
+/* ===== Bottom Nav (real component) ===== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+  z-index: 100;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 12px;
+  color: var(--text-light);
+}
+
+.nav-icon-container {
+  position: relative;
+  padding: 6px 14px;
+  border-radius: 12px;
+}
+
+.nav-indicator {
+  position: absolute;
+  inset: 0;
+  background: var(--purple-light);
+  border-radius: 12px;
+  z-index: 0;
+}
+
+.nav-icon, .nav-icon-active {
+  position: relative;
+  z-index: 1;
+}
+
+.nav-icon-active {
+  color: var(--purple);
+}
+
+.nav-label {
+  font-size: 10px;
+  color: var(--text-light);
+}
+
+.nav-label-active {
+  color: var(--purple);
+  font-weight: 600;
+}
+
+/* ===== Button (generic) ===== */
+.btn {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 20px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-sm { font-size: 12px; padding: 8px 14px; }
+.btn-md { font-size: 14px; }
+.btn-lg { font-size: 16px; padding: 14px 24px; }
+
+.btn-primary { background: var(--purple); color: white; }
+.btn-success { background: var(--green); color: white; }
+.btn-warning { background: var(--yellow); color: var(--text-dark); }
+.btn-danger { background: #ef4444; color: white; }
+.btn-ghost { background: var(--purple-light); color: var(--purple); }
+
+.btn-full { width: 100%; }
+.btn-disabled { opacity: 0.5; pointer-events: none; }
+
+/* ===== Game Card ===== */
+.game-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-soft);
+  min-height: 130px;
+}
+
+.game-card-locked {
+  filter: grayscale(0.6);
+}
+
+.game-card-gradient {
+  height: 60px;
+  width: 100%;
+}
+
+.game-card-content {
+  padding: 10px 12px 14px;
+  text-align: center;
+  position: relative;
+}
+
+.game-card-emoji-container {
+  margin-top: -30px;
+  margin-bottom: 6px;
+}
+
+.game-card-emoji {
+  font-size: 32px;
+  display: inline-block;
+  background: var(--card-bg);
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  line-height: 56px;
+  box-shadow: var(--shadow-soft);
+}
+
+.game-card-title {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.game-card-desc {
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+.game-card-lock-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--text-light);
+}
+
+/* ===== Header ===== */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-back-btn {
+  background: var(--purple-light);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--purple);
+}
+
+.header-title {
+  font-size: 18px;
+  color: var(--text-dark);
+}
+
+/* ===== Stars ===== */
+.stars-container {
+  position: relative;
+}
+
+.stars-display {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--purple-light);
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+.stars-count {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-dark);
+}
+
+.stars-change {
+  position: absolute;
+  top: -14px;
+  right: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+}
